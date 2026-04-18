@@ -1,0 +1,29 @@
+{
+  "name": "srttrans",
+  "version": "0.1.0",
+  "description": "Convert subtitle files between .srt and .fst formats",
+  "bin": {
+    "srttrans": "./bin/srttrans.ts"
+  },
+  "scripts": {
+    "start": "ts-node bin/srttrans.ts",
+    "strip": "ts-node bin/srttrans.ts strip",
+    "combine": "ts-node bin/srttrans.ts combine",
+    "sync": "ts-node bin/srttrans.ts sync",
+    "build": "tsc --outDir dist",
+    "test": "jest",
+    "test:unit": "jest tests/unit",
+    "test:int": "jest tests/integration",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@types/jest": "30.0.0",
+    "@types/node": "25.6.0",
+    "jest": "30.3.0",
+    "ts-jest": "29.4.9",
+    "ts-node": "10.9.2",
+    "typescript": "6.0.3"
+  }
+}
